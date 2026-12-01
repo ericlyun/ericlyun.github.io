@@ -11,11 +11,13 @@ redirect_from:
 
 *Professor of Integrated Circuit and EECS*  
 *Boya Distinguished Professor of Peking University*  
-*ACM Distinguished Scientist/Member*
+*IEEE Fellow, ACM Distinguished Scientist/Member*
 
-I am an Endowed Boya Distinguished Professor in the School of Integrated Circuit and School of EECS at Peking University. My research interest is at the hardware-software interface with work spanning electronic design automation (EDA), hardware and software co-design, and computer architecture. My recent publications investigate new algorithms, programming models, design automation tools and methodologies, and hardware for high-performance and energy-efficient computer systems. I have authored over 200 scientific publications in the leading international journals and conferences. My research has been recognized with six Best Paper Awards, six Best Paper Award Nominations, National Science Fund for Distinguished Young Scholars, CCF-IEEE CS Young Computer Scientist Award, Beijing Natural Science Fund for Distinguished Young Scholars, Beijing Academy of Artificial Intelligence (BAAI) Young Scientist Award, and National Youth Top-notch Talent Fund. I am an ACM Distinguished Scientist/Member and received the Teaching Excellence Award Peking University in 2024.
+Dr. Yun Liang is an Endowed Boya Distinguished Professor in the School of Integrated Circuit and School of EECS at Peking University. His research is at the hardware-software interface, with work spanning machine learning infrastructure, hardware and software co-design, and computer architecture. His recent publications investigate new infrastructure, algorithms, programming models, design automation tools and methodologies, and hardware for high-performance and reliable machine learning systems.
 
-I currently serve as Associate Editor of the ACM Transactions on Embedded Computing Systems (TECS) and ACM Transactions on Reconfigurable Technology and Systems (TRETS). I was the program chair of 30th Annual IEEE International Conference on Application-specific Systems, Architecture and Processors (ASAP) 2019 and the International Conference on Field Programmable Technology (FPT) 2022. I also serve in the program committees in the premier conferences including DAC, ICCAD, FPGA, FCCM, HPCA, MICRO, DATE, ASPDAC, ASPLOS, ISCA, PPoPP, PACT, CGO, ICS, CC, CASES, LCTES, ASAP, and ICCD. Prior to joining Peking University, I received my Ph.D in Computer Science from National University of Singapore in 2010. Upon graduation, I worked as a Research Scientist in UIUC.
+He is an IEEE Fellow and ACM Distinguished Scientist/Member. He has authored over 200 scientific publications in leading international journals and conferences. His research has been recognized with six Best Paper Awards (including ASPLOS 2026, ASPDAC 2026, ICCAD 2017, and FCCM 2011), six Best Paper Award Nominations, the National Science Fund for Distinguished Young Scholars, the CCF-IEEE CS Young Computer Scientist Award, the Beijing Natural Science Fund for Distinguished Young Scholars, the Beijing Academy of Artificial Intelligence (BAAI) Young Scientist Award, and the National Youth Top-notch Talent Fund. He received the Teaching Excellence Award from Peking University in 2024. Prior to joining Peking University, he received his Ph.D. in Computer Science from the National University of Singapore. Upon graduation, he worked as a Research Scientist at UIUC.
+
+I currently serve as Associate Editor of the ACM Transactions on Embedded Computing Systems (TECS) and ACM Transactions on Reconfigurable Technology and Systems (TRETS). I was the program chair of 30th Annual IEEE International Conference on Application-specific Systems, Architecture and Processors (ASAP) 2019 and the International Conference on Field Programmable Technology (FPT) 2022. I also serve in the program committees in the premier conferences including DAC, ICCAD, FPGA, FCCM, HPCA, MICRO, DATE, ASPDAC, ASPLOS, ISCA, PPoPP, PACT, CGO, ICS, CC, CASES, LCTES, ASAP, and ICCD.
 
 
 ## To Perspective Postdocs, Students, and Interns
@@ -24,6 +26,7 @@ I am looking for highly motivated graduate students, postdocs, and interns to wo
 
 ## News ([Full List](/news/))
 
+- **Nov 2026**: Prof. Yun Liang was elevated to IEEE Fellow.
 - **Nov 2026**: Two HPCA papers are accepted.
 - **Nov 2026**: GUALO is nominated for BPA of ICCAD.
 - **Oct 2026**: Inducted into the MICRO Hall of Fame.
@@ -35,7 +38,6 @@ I am looking for highly motivated graduate students, postdocs, and interns to wo
 - **May 2026**: One ICML paper is accepted! 
 - **April 2026**: Two ISCA papers are accepted!
 - **Mar 2026**: ISAMORE wins ASPLOS 2026 Best Paper Award! 
-- **Mar 2026**: Three DAC papers are accepted!
 
 ## Selected Recent Publications ([Full List](/publications/))
 
@@ -52,6 +54,7 @@ I am looking for highly motivated graduate students, postdocs, and interns to wo
 
 ## Awards and Honors
 
+- **IEEE Fellow (Class of 2027).**
 - **ACM SIGMICRO Hall of Fame.**
 - **Best Paper Award Nomination**. International Conference on Computer Aided Design (ICCAD), November, 2026.
 - <span style="color:red">**Best Paper Award**</span>. ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS), 2026.
