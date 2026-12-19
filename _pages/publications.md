@@ -6,6 +6,10 @@ author_profile: true
 
 ## Journal Publications  
 
+### 2026
+
+| [J45] | Xiaochen Hao, Chu Wang, Hao Luo, Chao Yang, **Yun Liang**. "A Dataflow Accelerator for Solving Partial Differential Equations on Structured Grids," to appear in the ACM Transactions on Architecture and Code Optimization (**TACO**). |
+
 ### 2025
 
 | [J44] |	Yangjie Zhou, Zhihui Zhang, Shuwen Lu, Cong Guo, Jingwen Leng, Feng Zhang, Yufei Ma, **Yun Liang**, Minyi Guo. "A Full-Stack Framework for GNN Acceleration via Partition-Compiler-Architecture Co-Design," in the IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (**TCAD**), Vol: 45, Issue: 5, pp. 2348-2361, 2025. |
@@ -99,10 +103,12 @@ author_profile: true
 
 ### 2027
 
-| [C146] | Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, **Yun Liang**. "Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification", to appear in the proceedings of ACM International Conference on Architectural Support for Programming Languages and Operating Systems (**ASPLOS**), 2027. |
-| [C145] | Chu Wang, Jingxu Ng, Mile Xia, Kexing Zhou, Youwei Zhuo, Yibo Lin, **Yun Liang**. "MegaSim: Scalable Distributed RTL Simulation for Thousand-Core Clusters", to appear in the proceedings of IEEE International Symposium on High Performance Computer Architecture (**HPCA**), 2027. |
-| [C144] | Zhan Chen, Yihan Fu, Wenshuo Yue, Daijing Shi, Chenyun Yin, Mingrui Wu, Xiangyu Zhang, **Yun Liang**, Bonan Yan. "AMARA: Compiler-Driven Accelerator Architecture Design for Graphical Probabilistic Sampling", to appear in the proceedings of IEEE International Symposium on High Performance Computer Architecture (**HPCA**), 2027. |
-| [C143] | Xizhe Shi, Zizheng Guo, Zuodong Zhang, Guannan Guo, **Yun Liang**, Runsheng Wang and Yibo Lin. "Fast Clock-Aware Timing Propagation for Complex Clock Logic and Constraints with State Flow Graph Abstraction", to appear in the proceedings of the Asia and South Pacific Design Automation Conference (**ASPDAC**), Jan. 2027. |
+| [C148] | Chenyun Yin, Youwei Xiao, Yuze Luo, Yuyang Zou, **Yun Liang**. "Taming Equality Saturation by Synthesizing Reusable Strategies", to appear in the proceedings of the International Conference on Learning Representations (**ICLR**), April. 2027. |
+| [C147] | Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, **Yun Liang**. "Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification", to appear in the proceedings of ACM International Conference on Architectural Support for Programming Languages and Operating Systems (**ASPLOS**), April. 2027. |
+| [C146] | Chu Wang, Jingxu Ng, Mile Xia, Kexing Zhou, Youwei Zhuo, Yibo Lin, **Yun Liang**. "MegaSim: Scalable Distributed RTL Simulation for Thousand-Core Clusters", to appear in the proceedings of IEEE International Symposium on High Performance Computer Architecture (**HPCA**), March. 2027. |
+| [C145] | Zhan Chen, Yihan Fu, Wenshuo Yue, Daijing Shi, Chenyun Yin, Mingrui Wu, Xiangyu Zhang, **Yun Liang**, Bonan Yan. "AMARA: Compiler-Driven Accelerator Architecture Design for Graphical Probabilistic Sampling", to appear in the proceedings of IEEE International Symposium on High Performance Computer Architecture (**HPCA**), March. 2027. |
+| [C144] | Xizhe Shi, Zizheng Guo, Zhuangfei Wang, Tianxiang Zhu, Zhuodong Zhang, Guannan Guo, **Yun Liang**, Runsheng Wang, Yibo Lin. "HeteroPower 2.0: A CPU-GPU Heterogeneous Engine for Glitch-Aware Time-Based Gate-Level Power Analysis", to appear in the proceedings of the Asia and South Pacific Design Automation Conference (**ASPDAC**), Jan. 2027. |
+| [C143] | Xizhe Shi, Zizheng Guo, Zuodong Zhang, Guannan Guo, **Yun Liang**, Runsheng Wang and Yibo Lin. "HeteroSTA 2.0: Fast Clock-Aware Timing Propagation for Complex Clock Logic and Constraints with State Flow Graph Abstraction", to appear in the proceedings of the Asia and South Pacific Design Automation Conference (**ASPDAC**), Jan. 2027. |
 
 ### 2026
 

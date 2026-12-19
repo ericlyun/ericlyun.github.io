@@ -7,6 +7,7 @@ author_profile: true
 ## ALL News
 
 ### 2026
+- **Dec 2026**: One ICLR paper is accepted!
 - **Nov 2026**: Prof. Yun Liang was elevated to IEEE Fellow.
 - **Nov 2026**: Two HPCA papers are accepted.
 - **Nov 2026**: GUALO is nominated for BPA of ICCAD.
