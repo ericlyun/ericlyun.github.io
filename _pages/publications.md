@@ -103,7 +103,8 @@ author_profile: true
 
 ### 2027
 
-| [C148] | Chenyun Yin, Youwei Xiao, Yuze Luo, Yuyang Zou, **Yun Liang**. "Taming Equality Saturation by Synthesizing Reusable Strategies", to appear in the proceedings of the International Conference on Learning Representations (**ICLR**), April. 2027. |
+| [C149] | Chenyun Yin, Youwei Xiao, Yuze Luo, Yuyang Zou, **Yun Liang**. "Taming Equality Saturation by Synthesizing Reusable Strategies", to appear in the proceedings of the International Conference on Learning Representations (**ICLR**), April. 2027. |
+| [C148] | Yuyang Zou, Youwei Xiao, Yitian Sun, **Yun Liang**. "SkyEgg: Heterogeneity-Aware Hardware Synthesis via Equality Saturation", to appear in the proceedings of ACM International Conference on Architectural Support for Programming Languages and Operating Systems (**ASPLOS**), April. 2027. |
 | [C147] | Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, **Yun Liang**. "Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification", to appear in the proceedings of ACM International Conference on Architectural Support for Programming Languages and Operating Systems (**ASPLOS**), April. 2027. |
 | [C146] | Chu Wang, Jingxu Ng, Mile Xia, Kexing Zhou, Youwei Zhuo, Yibo Lin, **Yun Liang**. "MegaSim: Scalable Distributed RTL Simulation for Thousand-Core Clusters", to appear in the proceedings of IEEE International Symposium on High Performance Computer Architecture (**HPCA**), March. 2027. |
 | [C145] | Zhan Chen, Yihan Fu, Wenshuo Yue, Daijing Shi, Chenyun Yin, Mingrui Wu, Xiangyu Zhang, **Yun Liang**, Bonan Yan. "AMARA: Compiler-Driven Accelerator Architecture Design for Graphical Probabilistic Sampling", to appear in the proceedings of IEEE International Symposium on High Performance Computer Architecture (**HPCA**), March. 2027. |

@@ -26,6 +26,7 @@ I am looking for highly motivated graduate students, postdocs, and interns to wo
 
 ## News ([Full List](/news/))
 
+- **Dec 2026**: One ASPLOS paper is accepted!
 - **Dec 2026**: One ICLR paper is accepted!
 - **Nov 2026**: Prof. Yun Liang was elevated to IEEE Fellow.
 - **Nov 2026**: Two HPCA papers are accepted.
@@ -37,7 +38,6 @@ I am looking for highly motivated graduate students, postdocs, and interns to wo
 - **June 2026**: Invited talk at EPFL on agile processor specialization.
 - **June 2026**: Honored to serve as a dissertation committee at EPFL. Congratulations to Canberk!
 - **May 2026**: One ICML paper is accepted! 
-- **April 2026**: Two ISCA papers are accepted!
 
 ## Selected Recent Publications ([Full List](/publications/))
 
